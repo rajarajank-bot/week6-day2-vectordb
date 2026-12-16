@@ -1,0 +1,3 @@
+venv/
+qdrant_local_db/
+.ipynb_checkpoints/
